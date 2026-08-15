@@ -11,13 +11,13 @@ delivery, and observability - structured logging and distributed tracing.
 
 ### Stack
 
-| | |
-|---|---|
-| **Core** | Python · Django · DRF · FastAPI · asyncio |
-| **Data** | SQL · Oracle |
-| **Integration** | SOAP (zeep) · REST API · XML/XSD · httpx |
-| **Infrastructure** | Docker · GitLab CI · GitHub Actions · Git · Bash/Linux |
-| **Practices** | pytest · linters · OpenTelemetry · HashiCorp Vault · AI-assisted development (Claude Code) |
+<table>
+<tr><td><b>Core</b></td><td>Python · Django · DRF · FastAPI · asyncio</td></tr>
+<tr><td><b>Data</b></td><td>SQL · Oracle</td></tr>
+<tr><td><b>Integration</b></td><td>SOAP (zeep) · REST API · XML/XSD · httpx</td></tr>
+<tr><td><b>Infrastructure</b></td><td>Docker · GitLab CI · GitHub Actions · Git · Bash/Linux</td></tr>
+<tr><td><b>Practices</b></td><td>pytest · linters · OpenTelemetry · HashiCorp Vault · AI-assisted development (Claude Code)</td></tr>
+</table>
 
 ### Education
 
@@ -28,7 +28,7 @@ Python Fundamentals (2021)
 
 ### Languages
 
-Russian - native · English - B2, Upper-Intermediate
+Russian (Native) · English (B2, Upper-Intermediate)
 
 ### Contacts
 
