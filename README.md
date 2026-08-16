@@ -2,7 +2,7 @@
 
 Python backend developer · 20 years old · Moscow, Russia
 
-Backend intern at **MWS Web Services**. BSc student at **NUST MISIS**,
+Backend intern at **MTS Web Services**. BSc student at **NUST MISIS**,
 Computer Science and Engineering, class of 2028.
 
 Currently rewriting a legacy Java integration service in Python: SOAP integration
